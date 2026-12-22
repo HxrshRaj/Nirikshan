@@ -72,6 +72,9 @@ filterwarnings = [
     "ignore:Using `httpx` with `starlette.testclient`:Warning",
 ]
 
+[tool.setuptools.package-data]
+"nirikshan.secdetect" = ["samples/*.log", "samples/*.json"]
+
 [tool.ruff]
 line-length = 110
 target-version = "py311"

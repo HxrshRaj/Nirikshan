@@ -24,3 +24,5 @@ docs/screenshots
 .env
 .env.*
 !.env.example
+
+!src/nirikshan/secdetect/samples/*.log

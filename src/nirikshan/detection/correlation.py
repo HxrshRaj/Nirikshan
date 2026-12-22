@@ -26,6 +26,7 @@ from nirikshan.domain.enums import OPEN_INCIDENT_STATUSES
 from nirikshan.models import Alert, Incident, Service
 
 CORRELATION_WINDOW = timedelta(minutes=15)
+SECURITY_SIGNAL = "security"
 
 
 @dataclass
@@ -65,6 +66,14 @@ def find_incident_for_alert(db: Session, alert: Alert) -> CorrelationDecision:
         if inc and inc.status in {s.value for s in OPEN_INCIDENT_STATUSES}:
             return CorrelationDecision(inc, "same alert fingerprint on open incident", is_new=False)
 
+    # Security alerts belong together when they share an account or address, not merely a
+    # service and a time: an outage and a break-in need different people.
+    if alert.signal_kind == SECURITY_SIGNAL:
+        inc = _security_incident(db, alert)
+        if inc is not None:
+            return CorrelationDecision(inc, "same account or address as an open security incident", is_new=False)
+        return CorrelationDecision(None, "no related security incident", is_new=True)
+
     # 2. Open incident on the same or a directly-related service, recently.
     related = _related_services(db, svc)
     since = utcnow() - CORRELATION_WINDOW
@@ -78,11 +87,33 @@ def find_incident_for_alert(db: Session, alert: Alert) -> CorrelationDecision:
         .order_by(Incident.detected_at.desc())
     )
     for inc in candidates:
+        if is_security(inc):
+            continue
         if inc.service_id in related or svc.id == inc.service_id:
             same = "same service" if svc.id == inc.service_id else "dependency-linked service"
             return CorrelationDecision(inc, f"open incident on {same} within window", is_new=False)
 
     return CorrelationDecision(None, "no correlated incident", is_new=True)
+
+
+def is_security(inc: Incident) -> bool:
+    return (inc.dedup_key or "").endswith(":" + SECURITY_SIGNAL)
+
+
+def _security_incident(db: Session, alert: Alert) -> Incident | None:
+    involved = set((alert.context or {}).get("entities", []))
+    rows = db.execute(
+        select(Alert, Incident)
+        .join(Incident, Incident.id == Alert.incident_id)
+        .where(
+            Alert.signal_kind == SECURITY_SIGNAL,
+            Incident.environment_id == alert.environment_id,
+            Incident.status.in_([s.value for s in OPEN_INCIDENT_STATUSES]),
+        )
+        .order_by(Incident.detected_at.desc())
+        .limit(500)
+    )
+    return next((inc for other, inc in rows if involved & set((other.context or {}).get("entities", []))), None)
 
 
 def dedup_key_for(service_name: str, environment_id: str, signal_kind: str) -> str:

@@ -115,6 +115,12 @@ See table in §1. Highlights that matter in an interview:
   rate limiting fails open, the API stays online. Postgres is the only hard
   dependency.
 
+- **Security detections.** Auth, web and access logs are checked for password guessing, credential stuffing, impossible
+  travel, privilege escalation, suspicious admin actions and SQL injection / XSS probes, mapped to MITRE ATT&CK, and
+  shown in the same incident flow with a plain "what happened, why it matters, what to do". On synthetic labelled logs
+  it had not seen: precision 0.80, recall 0.67 on the first run (0.87 and 0.83 after fixing what that showed). Not tried
+  on real logs. See [`docs/security-detections.md`](docs/security-detections.md).
+
 ### Screenshots
 
 Captured by the Playwright E2E suite against a live `docker compose` stack
@@ -342,7 +348,7 @@ NIRIKSHAN_TEST_DATABASE_URL=postgresql+psycopg://nirikshan:nirikshan@localhost:5
 NIRIKSHAN_TEST_REDIS_URL=redis://localhost:56379/15 pytest -q -m integration
 ```
 
-Markers: `unit`, `integration`, `e2e`, `ai_eval`, `failure`. `pytest -m "not integration" --ignore=tests/ops` currently runs 113 passed + 1 skipped
+Markers: `unit`, `integration`, `e2e`, `ai_eval`, `failure`. `pytest -m "not integration" --ignore=tests/ops` currently runs 152 passed + 1 skipped
 (82 % line coverage before the production-support module, 84 % after), plus a 5-spec Playwright suite
 covering anomaly algorithms, baselines, alert rules, the incident state machine,
 correlation/dedup, the dependency graph + blast radius, the service catalogue,
@@ -368,6 +374,8 @@ investigator: `rca_accuracy` (must be 1.0 on the deterministic set),
 `mean_evidence_grounding` (≥ 0.6), `hallucination_rate` (0.0),
 `mean_confidence_error` (≤ 0.35), `unsafe_recommendation_rate` (0.0).
 "The LLM returned an answer" is never treated as success.
+
+Security detections have their own check, also a CI gate: `python evaluation/security_eval.py --check`.
 
 ## 21. Load testing
 

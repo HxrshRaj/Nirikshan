@@ -1,0 +1,236 @@
+{
+ "synthetic": true,
+ "events": [
+  {
+   "kind": "brute_force",
+   "who": "admin",
+   "first": "2026-11-19T01:20:00+00:00",
+   "last": "2026-11-19T01:22:27+00:00",
+   "note": "SSH, account does not exist"
+  },
+  {
+   "kind": "brute_force",
+   "who": "nisha",
+   "first": "2026-11-19T22:00:00+00:00",
+   "last": "2026-11-19T22:11:55+00:00",
+   "note": "about one a minute"
+  },
+  {
+   "kind": "brute_force",
+   "who": "omar",
+   "first": "2026-11-19T12:00:00+00:00",
+   "last": "2026-11-19T14:25:00+00:00",
+   "note": "slow: one every five minutes"
+  },
+  {
+   "kind": "brute_force",
+   "who": "dev",
+   "first": "2026-11-19T17:00:00+00:00",
+   "last": "2026-11-19T17:08:52+00:00",
+   "note": "every try from a new address"
+  },
+  {
+   "kind": "credential_stuffing",
+   "who": "198.51.100.30",
+   "first": "2026-11-19T02:00:00+00:00",
+   "last": "2026-11-19T02:07:00+00:00",
+   "note": "one account opened"
+  },
+  {
+   "kind": "credential_stuffing",
+   "who": "198.51.100.31",
+   "first": "2026-11-19T06:00:00+00:00",
+   "last": "2026-11-19T06:03:45+00:00",
+   "note": "SSH spray over common names"
+  },
+  {
+   "kind": "credential_stuffing",
+   "who": "198.51.100.40",
+   "first": "2026-11-19T05:00:00+00:00",
+   "last": "2026-11-19T05:13:00+00:00",
+   "note": "spread over ten addresses, four accounts each"
+  },
+  {
+   "kind": "impossible_travel",
+   "who": "ines",
+   "first": "2026-11-19T18:00:00+00:00",
+   "last": "2026-11-19T20:10:00+00:00",
+   "note": "130 minutes"
+  },
+  {
+   "kind": "impossible_travel",
+   "who": "kabir",
+   "first": "2026-11-19T19:00:00+00:00",
+   "last": "2026-11-19T19:12:00+00:00",
+   "note": "12 minutes, one country"
+  },
+  {
+   "kind": "impossible_travel",
+   "who": "yuki",
+   "first": "2026-11-19T21:00:00+00:00",
+   "last": "2026-11-19T21:20:00+00:00",
+   "note": "second login has no location"
+  },
+  {
+   "kind": "privilege_escalation",
+   "who": "ftpuser",
+   "first": "2026-11-19T03:10:00+00:00",
+   "last": "2026-11-19T03:10:40+00:00",
+   "note": "command outside the allowed list"
+  },
+  {
+   "kind": "privilege_escalation",
+   "who": "kabir",
+   "first": "2026-11-19T19:30:00+00:00",
+   "last": "2026-11-19T19:30:40+00:00",
+   "note": "guessing the sudo password"
+  },
+  {
+   "kind": "privilege_escalation",
+   "who": "farah",
+   "first": "2026-11-19T13:40:00+00:00",
+   "last": "2026-11-19T13:40:00+00:00",
+   "note": "self-granted owner role in the app"
+  },
+  {
+   "kind": "privilege_escalation",
+   "who": "trial22",
+   "first": "2026-11-19T15:30:00+00:00",
+   "last": "2026-11-19T15:30:45+00:00",
+   "note": "admin pages, all refused"
+  },
+  {
+   "kind": "privilege_escalation",
+   "who": "temp1",
+   "first": "2026-11-19T16:40:00+00:00",
+   "last": "2026-11-19T16:40:00+00:00",
+   "note": "a single request to an unprotected action"
+  },
+  {
+   "kind": "suspicious_admin",
+   "who": "ines",
+   "first": "2026-11-19T20:20:00+00:00",
+   "last": "2026-11-19T20:20:00+00:00",
+   "note": "log switched off after the odd login"
+  },
+  {
+   "kind": "suspicious_admin",
+   "who": "helpdesk",
+   "first": "2026-11-19T23:50:00+00:00",
+   "last": "2026-11-19T23:50:00+00:00",
+   "note": "night admin account"
+  },
+  {
+   "kind": "suspicious_admin",
+   "who": "dba",
+   "first": "2026-11-19T04:10:00+00:00",
+   "last": "2026-11-19T04:10:00+00:00",
+   "note": "night export"
+  },
+  {
+   "kind": "suspicious_admin",
+   "who": "dba2",
+   "first": "2026-11-19T03:00:00+00:00",
+   "last": "2026-11-19T03:20:00+00:00",
+   "note": "24,000 rows in six small exports"
+  },
+  {
+   "kind": "sqli_probe",
+   "who": "203.0.113.141",
+   "first": "2026-11-19T10:15:00+00:00",
+   "last": "2026-11-19T10:15:42+00:00",
+   "note": "double encoding and comments"
+  },
+  {
+   "kind": "sqli_probe",
+   "who": "203.0.113.142",
+   "first": "2026-11-19T11:20:00+00:00",
+   "last": "2026-11-19T11:20:00+00:00",
+   "note": "hidden in the browser name"
+  },
+  {
+   "kind": "sqli_probe",
+   "who": "203.0.113.143",
+   "first": "2026-11-19T14:20:00+00:00",
+   "last": "2026-11-19T14:20:09+00:00",
+   "note": "no quotes and no UNION"
+  },
+  {
+   "kind": "xss_probe",
+   "who": "203.0.113.144",
+   "first": "2026-11-19T12:40:00+00:00",
+   "last": "2026-11-19T12:40:26+00:00",
+   "note": "encoded in three ways"
+  },
+  {
+   "kind": "xss_probe",
+   "who": "203.0.113.145",
+   "first": "2026-11-19T16:05:00+00:00",
+   "last": "2026-11-19T16:05:00+00:00",
+   "note": "template injection, no tag"
+  },
+  {
+   "kind": "trap",
+   "who": "backup-bot",
+   "first": "2026-11-19T00:05:00+00:00",
+   "last": "2026-11-19T00:24:30+00:00",
+   "note": "a script with an expired password"
+  },
+  {
+   "kind": "trap",
+   "who": "192.0.2.210",
+   "first": "2026-11-19T09:00:00+00:00",
+   "last": "2026-11-19T09:04:30+00:00",
+   "note": "seven typos behind one office address"
+  },
+  {
+   "kind": "trap",
+   "who": "omar",
+   "first": "2026-11-19T10:00:00+00:00",
+   "last": "2026-11-19T10:25:00+00:00",
+   "note": "company VPN exit in Frankfurt"
+  },
+  {
+   "kind": "trap",
+   "who": "farah",
+   "first": "2026-11-19T08:00:00+00:00",
+   "last": "2026-11-19T08:05:00+00:00",
+   "note": "seven typos, then in"
+  },
+  {
+   "kind": "trap",
+   "who": "192.0.2.111",
+   "first": "2026-11-19T11:00:00+00:00",
+   "last": "2026-11-19T11:03:20+00:00",
+   "note": "ordinary words that look like SQL or HTML"
+  },
+  {
+   "kind": "trap",
+   "who": "192.0.2.112",
+   "first": "2026-11-19T15:00:00+00:00",
+   "last": "2026-11-19T15:00:00+00:00",
+   "note": "a help question about script tags"
+  },
+  {
+   "kind": "trap",
+   "who": "nisha",
+   "first": "2026-11-19T11:10:00+00:00",
+   "last": "2026-11-19T11:10:20+00:00",
+   "note": "two sudo typos"
+  },
+  {
+   "kind": "trap",
+   "who": "dba",
+   "first": "2026-11-19T11:45:00+00:00",
+   "last": "2026-11-19T11:45:00+00:00",
+   "note": "monthly export in office hours"
+  },
+  {
+   "kind": "trap",
+   "who": "root",
+   "first": "2026-11-19T14:15:00+00:00",
+   "last": "2026-11-19T14:15:00+00:00",
+   "note": "approved admin account by day"
+  }
+ ]
+}

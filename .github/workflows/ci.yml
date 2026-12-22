@@ -59,6 +59,8 @@ jobs:
         run: pytest -q -m integration
       - name: AI evaluation harness
         run: python evaluation/run_eval.py
+      - name: Security detections (precision and recall on synthetic labelled logs)
+        run: python evaluation/security_eval.py --check
       - name: Dependency audit (advisory)
         run: pip-audit --skip-editable || true
 
