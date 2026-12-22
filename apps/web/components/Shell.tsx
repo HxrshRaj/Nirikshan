@@ -19,6 +19,9 @@ const NAV: { href: string; label: string; group?: string }[] = [
   { href: "/investigations", label: "AI Investigations" },
   { href: "/remediations", label: "Remediations" },
   { href: "/history", label: "Incident History" },
+  { href: "/production", label: "Production KPIs" },
+  { href: "/problems", label: "Problems" },
+  { href: "/bridges", label: "Factory Bridge" },
   { href: "/settings", label: "Settings" },
 ];
 
