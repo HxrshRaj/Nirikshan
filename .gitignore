@@ -52,3 +52,6 @@ apps/web/playwright-report/
 apps/web/e2e/screenshots/
 apps/web/blob-report/
 apps/web/.playwright/
+
+# synthetic sample logs for the security detections are part of the package
+!src/nirikshan/secdetect/samples/*.log

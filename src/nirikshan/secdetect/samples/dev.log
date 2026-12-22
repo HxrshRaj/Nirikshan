@@ -1,0 +1,720 @@
+# SYNTHETIC DATA. Invented people, addresses and events, made by evaluation/make_security_logs.py.
+# Not real logs. Attacks are labelled in dev.labels.json.
+{"ts": "2026-11-03T01:15:00+00:00", "event": "user_create", "user": "ops2", "ip": "10.0.0.5", "outcome": "success", "target": "svc_backup2", "role": "admin"}
+2026-11-03T02:10:00+00:00 web-1 sshd[9095]: Failed password for root from 203.0.113.9 port 30372 ssh2
+2026-11-03T02:10:04+00:00 web-1 sshd[9087]: Failed password for root from 203.0.113.9 port 51566 ssh2
+2026-11-03T02:10:08+00:00 web-1 sshd[4813]: Failed password for root from 203.0.113.9 port 44694 ssh2
+2026-11-03T02:10:12+00:00 web-1 sshd[4007]: Failed password for root from 203.0.113.9 port 45875 ssh2
+2026-11-03T02:10:16+00:00 web-1 sshd[1602]: Failed password for root from 203.0.113.9 port 32559 ssh2
+2026-11-03T02:10:20+00:00 web-1 sshd[9790]: Failed password for root from 203.0.113.9 port 58334 ssh2
+2026-11-03T02:10:24+00:00 web-1 sshd[1448]: Failed password for root from 203.0.113.9 port 34260 ssh2
+2026-11-03T02:10:28+00:00 web-1 sshd[4004]: Failed password for root from 203.0.113.9 port 42567 ssh2
+2026-11-03T02:10:32+00:00 web-1 sshd[8564]: Failed password for root from 203.0.113.9 port 37385 ssh2
+2026-11-03T02:10:36+00:00 web-1 sshd[8040]: Failed password for root from 203.0.113.9 port 50303 ssh2
+2026-11-03T02:10:40+00:00 web-1 sshd[7055]: Failed password for root from 203.0.113.9 port 54438 ssh2
+2026-11-03T02:10:44+00:00 web-1 sshd[3573]: Failed password for root from 203.0.113.9 port 54937 ssh2
+2026-11-03T02:10:48+00:00 web-1 sshd[6863]: Failed password for root from 203.0.113.9 port 53671 ssh2
+2026-11-03T02:10:52+00:00 web-1 sshd[1745]: Failed password for root from 203.0.113.9 port 41492 ssh2
+2026-11-03T02:10:56+00:00 web-1 sshd[1999]: Failed password for root from 203.0.113.9 port 34840 ssh2
+2026-11-03T02:11:00+00:00 web-1 sshd[5434]: Failed password for root from 203.0.113.9 port 35318 ssh2
+2026-11-03T02:11:04+00:00 web-1 sshd[1515]: Failed password for root from 203.0.113.9 port 59368 ssh2
+2026-11-03T02:11:08+00:00 web-1 sshd[1365]: Failed password for root from 203.0.113.9 port 37914 ssh2
+2026-11-03T02:11:12+00:00 web-1 sshd[7141]: Failed password for root from 203.0.113.9 port 34751 ssh2
+2026-11-03T02:11:16+00:00 web-1 sshd[2317]: Failed password for root from 203.0.113.9 port 53371 ssh2
+2026-11-03T02:11:20+00:00 web-1 sshd[1664]: Failed password for root from 203.0.113.9 port 34545 ssh2
+2026-11-03T02:11:24+00:00 web-1 sshd[6506]: Failed password for root from 203.0.113.9 port 49712 ssh2
+2026-11-03T02:11:28+00:00 web-1 sshd[1512]: Failed password for root from 203.0.113.9 port 49417 ssh2
+2026-11-03T02:11:32+00:00 web-1 sshd[2744]: Failed password for root from 203.0.113.9 port 37535 ssh2
+2026-11-03T02:11:36+00:00 web-1 sshd[5596]: Failed password for root from 203.0.113.9 port 35896 ssh2
+2026-11-03T02:11:40+00:00 web-1 sshd[4029]: Failed password for root from 203.0.113.9 port 44755 ssh2
+2026-11-03T02:11:44+00:00 web-1 sshd[2737]: Failed password for root from 203.0.113.9 port 44319 ssh2
+2026-11-03T02:11:48+00:00 web-1 sshd[4185]: Failed password for root from 203.0.113.9 port 32413 ssh2
+2026-11-03T02:11:52+00:00 web-1 sshd[9458]: Failed password for root from 203.0.113.9 port 35508 ssh2
+2026-11-03T02:11:56+00:00 web-1 sshd[2057]: Failed password for root from 203.0.113.9 port 35525 ssh2
+2026-11-03T02:12:00+00:00 web-1 sshd[9674]: Failed password for root from 203.0.113.9 port 55940 ssh2
+2026-11-03T02:12:04+00:00 web-1 sshd[7052]: Failed password for root from 203.0.113.9 port 43427 ssh2
+2026-11-03T02:12:08+00:00 web-1 sshd[3351]: Failed password for root from 203.0.113.9 port 42391 ssh2
+2026-11-03T02:12:12+00:00 web-1 sshd[9222]: Failed password for root from 203.0.113.9 port 33158 ssh2
+2026-11-03T02:12:16+00:00 web-1 sshd[7257]: Failed password for root from 203.0.113.9 port 30183 ssh2
+2026-11-03T02:12:20+00:00 web-1 sshd[8670]: Failed password for root from 203.0.113.9 port 40073 ssh2
+2026-11-03T02:12:24+00:00 web-1 sshd[1551]: Failed password for root from 203.0.113.9 port 50154 ssh2
+2026-11-03T02:12:28+00:00 web-1 sshd[1360]: Failed password for root from 203.0.113.9 port 36336 ssh2
+2026-11-03T02:12:32+00:00 web-1 sshd[6401]: Failed password for root from 203.0.113.9 port 30304 ssh2
+2026-11-03T02:12:36+00:00 web-1 sshd[7827]: Failed password for root from 203.0.113.9 port 59088 ssh2
+{"ts": "2026-11-03T02:30:00+00:00", "event": "export", "user": "ops", "ip": "10.0.0.5", "outcome": "success", "target": "customers", "rows": 48000}
+{"ts": "2026-11-03T03:00:00+00:00", "event": "login", "user": "user0@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:03+00:00", "event": "login", "user": "user1@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:06+00:00", "event": "login", "user": "user2@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:09+00:00", "event": "login", "user": "user3@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:12+00:00", "event": "login", "user": "user4@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:15+00:00", "event": "login", "user": "user5@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:18+00:00", "event": "login", "user": "user6@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:21+00:00", "event": "login", "user": "user7@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:24+00:00", "event": "login", "user": "user8@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:27+00:00", "event": "login", "user": "user9@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:30+00:00", "event": "login", "user": "user10@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:33+00:00", "event": "login", "user": "user11@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:36+00:00", "event": "login", "user": "user12@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:39+00:00", "event": "login", "user": "user13@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:42+00:00", "event": "login", "user": "user14@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:45+00:00", "event": "login", "user": "user15@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:48+00:00", "event": "login", "user": "user16@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:51+00:00", "event": "login", "user": "user17@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:54+00:00", "event": "login", "user": "user18@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:00:57+00:00", "event": "login", "user": "user19@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:00+00:00", "event": "login", "user": "user20@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:03+00:00", "event": "login", "user": "user21@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:06+00:00", "event": "login", "user": "user22@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:09+00:00", "event": "login", "user": "user23@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:12+00:00", "event": "login", "user": "user24@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:15+00:00", "event": "login", "user": "user25@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:18+00:00", "event": "login", "user": "user26@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:21+00:00", "event": "login", "user": "user27@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:24+00:00", "event": "login", "user": "user28@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:27+00:00", "event": "login", "user": "user29@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:30+00:00", "event": "login", "user": "user30@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:33+00:00", "event": "login", "user": "user31@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:36+00:00", "event": "login", "user": "user32@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:39+00:00", "event": "login", "user": "user33@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:42+00:00", "event": "login", "user": "user34@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:45+00:00", "event": "login", "user": "user35@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:48+00:00", "event": "login", "user": "user36@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:51+00:00", "event": "login", "user": "user37@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:54+00:00", "event": "login", "user": "user38@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:01:57+00:00", "event": "login", "user": "user39@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:00+00:00", "event": "login", "user": "user40@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:03+00:00", "event": "login", "user": "user41@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:06+00:00", "event": "login", "user": "user42@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:09+00:00", "event": "login", "user": "user43@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:12+00:00", "event": "login", "user": "user44@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:15+00:00", "event": "login", "user": "user45@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:18+00:00", "event": "login", "user": "user46@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:21+00:00", "event": "login", "user": "user47@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:24+00:00", "event": "login", "user": "user48@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:27+00:00", "event": "login", "user": "user49@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:30+00:00", "event": "login", "user": "user50@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:33+00:00", "event": "login", "user": "user51@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:36+00:00", "event": "login", "user": "user52@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:39+00:00", "event": "login", "user": "user53@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:42+00:00", "event": "login", "user": "user54@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:45+00:00", "event": "login", "user": "user55@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:48+00:00", "event": "login", "user": "user56@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:51+00:00", "event": "login", "user": "user57@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:54+00:00", "event": "login", "user": "user58@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T03:02:57+00:00", "event": "login", "user": "user59@example.com", "ip": "198.51.100.7", "outcome": "failure"}
+{"ts": "2026-11-03T04:30:00+00:00", "event": "login", "user": "customer0", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:30:09+00:00", "event": "login", "user": "customer1", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:30:18+00:00", "event": "login", "user": "customer2", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:30:27+00:00", "event": "login", "user": "customer3", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:30:36+00:00", "event": "login", "user": "customer4", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:30:45+00:00", "event": "login", "user": "customer5", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:30:54+00:00", "event": "login", "user": "customer6", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:31:03+00:00", "event": "login", "user": "customer7", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:31:12+00:00", "event": "login", "user": "customer8", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:31:21+00:00", "event": "login", "user": "customer9", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:31:30+00:00", "event": "login", "user": "customer10", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:31:39+00:00", "event": "login", "user": "customer11", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:31:48+00:00", "event": "login", "user": "customer12", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:31:57+00:00", "event": "login", "user": "customer13", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:32:06+00:00", "event": "login", "user": "customer14", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:32:15+00:00", "event": "login", "user": "customer15", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:32:24+00:00", "event": "login", "user": "customer16", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:32:33+00:00", "event": "login", "user": "customer17", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:32:42+00:00", "event": "login", "user": "customer18", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:32:51+00:00", "event": "login", "user": "customer19", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:33:00+00:00", "event": "login", "user": "customer20", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:33:09+00:00", "event": "login", "user": "customer21", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:33:18+00:00", "event": "login", "user": "customer22", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:33:27+00:00", "event": "login", "user": "customer23", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:33:36+00:00", "event": "login", "user": "customer24", "ip": "198.51.100.8", "outcome": "failure"}
+{"ts": "2026-11-03T04:34:00+00:00", "event": "login", "user": "meena", "ip": "198.51.100.8", "outcome": "success"}
+2026-11-03T05:00:00+00:00 web-1 sudo:   www-data : user NOT in sudoers ; TTY=pts/0 ; PWD=/home/www-data ; USER=root ; COMMAND=/bin/bash
+2026-11-03T05:00:15+00:00 web-1 sudo:   www-data : user NOT in sudoers ; TTY=pts/0 ; PWD=/home/www-data ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+2026-11-03T05:00:30+00:00 web-1 sudo:   www-data : user NOT in sudoers ; TTY=pts/0 ; PWD=/home/www-data ; USER=root ; COMMAND=/usr/bin/id
+{"ts": "2026-11-03T07:30:00+00:00", "event": "login", "user": "meena", "ip": "192.0.2.12", "outcome": "success", "geo": {"city": "Delhi", "lat": 28.61, "lon": 77.21}}
+{"ts": "2026-11-03T08:05:00+00:00", "event": "login", "user": "asha", "ip": "192.0.2.10", "outcome": "failure"}
+{"ts": "2026-11-03T08:05:30+00:00", "event": "login", "user": "asha", "ip": "192.0.2.10", "outcome": "failure"}
+{"ts": "2026-11-03T08:06:00+00:00", "event": "login", "user": "asha", "ip": "192.0.2.10", "outcome": "failure"}
+{"ts": "2026-11-03T08:06:30+00:00", "event": "login", "user": "asha", "ip": "192.0.2.10", "outcome": "failure"}
+{"ts": "2026-11-03T08:07:00+00:00", "event": "login", "user": "asha", "ip": "192.0.2.10", "outcome": "failure"}
+{"ts": "2026-11-03T08:09:00+00:00", "event": "login", "user": "asha", "ip": "192.0.2.10", "outcome": "success"}
+{"ts": "2026-11-03T08:23:22+00:00", "event": "login", "user": "sara", "ip": "192.0.2.15", "outcome": "failure", "geo": {"city": "Pune", "lat": 18.52, "lon": 73.86}}
+{"ts": "2026-11-03T08:24:22+00:00", "event": "login", "user": "meena", "ip": "192.0.2.12", "outcome": "failure", "geo": {"city": "Delhi", "lat": 28.61, "lon": 77.21}}
+{"ts": "2026-11-03T08:26:54+00:00", "event": "login", "user": "li", "ip": "192.0.2.14", "outcome": "failure", "geo": {"city": "Singapore", "lat": 1.35, "lon": 103.82}}
+{"ts": "2026-11-03T08:49:21+00:00", "event": "login", "user": "li", "ip": "192.0.2.14", "outcome": "success", "geo": {"city": "Singapore", "lat": 1.35, "lon": 103.82}}
+{"ts": "2026-11-03T08:55:55+00:00", "event": "login", "user": "meena", "ip": "192.0.2.12", "outcome": "success", "geo": {"city": "Delhi", "lat": 28.61, "lon": 77.21}}
+{"ts": "2026-11-03T09:00:00+00:00", "event": "login", "user": "office0", "ip": "192.0.2.200", "outcome": "failure"}
+{"ts": "2026-11-03T09:01:00+00:00", "event": "login", "user": "office1", "ip": "192.0.2.200", "outcome": "failure"}
+{"ts": "2026-11-03T09:02:00+00:00", "event": "login", "user": "office2", "ip": "192.0.2.200", "outcome": "failure"}
+192.0.2.13 - tom [03/Nov/2026:09:02:44 +0000] "GET /help HTTP/1.1" 200 3885 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+{"ts": "2026-11-03T09:03:00+00:00", "event": "login", "user": "office3", "ip": "192.0.2.200", "outcome": "failure"}
+192.0.2.10 - - [03/Nov/2026:09:03:29 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 8346 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:09:03:48 +0000] "GET /clients HTTP/1.1" 200 4475 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+{"ts": "2026-11-03T09:04:00+00:00", "event": "login", "user": "office4", "ip": "192.0.2.200", "outcome": "failure"}
+192.0.2.10 - asha [03/Nov/2026:09:07:19 +0000] "GET / HTTP/1.1" 404 6472 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:09:09:52 +0000] "GET /help HTTP/1.1" 200 6154 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:09:10:21 +0000] "GET /invoices/18 HTTP/1.1" 200 6563 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - sara [03/Nov/2026:09:13:51 +0000] "GET /clients HTTP/1.1" 200 6341 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:09:14:37 +0000] "GET /invoices/18 HTTP/1.1" 304 2012 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:09:14:58 +0000] "GET /search?q=october+report HTTP/1.1" 200 4591 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:09:15:40 +0000] "GET /static/app.js HTTP/1.1" 200 4781 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:09:15:52 +0000] "GET /static/app.js HTTP/1.1" 200 1383 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:09:16:50 +0000] "GET /static/app.js HTTP/1.1" 200 4214 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:09:17:15 +0000] "GET /api/invoices?page=2 HTTP/1.1" 404 596 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:09:18:26 +0000] "GET / HTTP/1.1" 200 1057 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:09:19:23 +0000] "GET /invoices HTTP/1.1" 200 6119 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:09:19:25 +0000] "GET /search?q=october+report HTTP/1.1" 304 8452 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:09:19:29 +0000] "GET / HTTP/1.1" 200 1392 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:09:23:30 +0000] "GET /help HTTP/1.1" 304 8855 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:09:24:55 +0000] "GET /invoices HTTP/1.1" 200 4083 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:09:26:32 +0000] "GET / HTTP/1.1" 304 2601 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:09:26:40 +0000] "GET /invoices HTTP/1.1" 200 5984 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:09:26:41 +0000] "GET /search?q=october+report HTTP/1.1" 304 1050 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:09:27:00 +0000] "GET /help HTTP/1.1" 200 969 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:09:27:46 +0000] "GET /invoices HTTP/1.1" 200 3334 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:09:30:11 +0000] "GET /search?q=october+report HTTP/1.1" 304 8478 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:09:31:10 +0000] "GET /static/app.js HTTP/1.1" 200 5127 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+{"ts": "2026-11-03T09:31:45+00:00", "event": "login", "user": "asha", "ip": "192.0.2.10", "outcome": "success", "geo": {"city": "Pune", "lat": 18.52, "lon": 73.86}}
+{"ts": "2026-11-03T09:33:34+00:00", "event": "login", "user": "ravi", "ip": "192.0.2.11", "outcome": "success", "geo": {"city": "Mumbai", "lat": 19.08, "lon": 72.88}}
+192.0.2.12 - meena [03/Nov/2026:09:34:00 +0000] "GET /search?q=october+report HTTP/1.1" 200 5514 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:09:34:23 +0000] "GET /help HTTP/1.1" 404 4805 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:09:37:25 +0000] "GET /clients HTTP/1.1" 200 2147 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:09:38:18 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 8231 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:09:38:36 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 5071 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:09:39:30 +0000] "GET /invoices/18 HTTP/1.1" 200 5864 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:09:39:43 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3223 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:09:40:33 +0000] "GET /search?q=october+report HTTP/1.1" 200 4709 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:09:41:39 +0000] "GET /invoices/18 HTTP/1.1" 200 5256 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:09:42:29 +0000] "GET /help HTTP/1.1" 200 1437 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:09:46:13 +0000] "GET /api/invoices?page=2 HTTP/1.1" 404 8364 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:09:46:29 +0000] "GET / HTTP/1.1" 200 7520 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:09:49:41 +0000] "GET /invoices/18 HTTP/1.1" 200 521 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:09:50:19 +0000] "GET /static/app.js HTTP/1.1" 200 1483 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:09:50:25 +0000] "GET / HTTP/1.1" 200 8997 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:09:50:30 +0000] "GET /static/app.js HTTP/1.1" 304 263 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:09:51:19 +0000] "GET /invoices/18 HTTP/1.1" 404 2966 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:09:53:11 +0000] "GET /invoices/18 HTTP/1.1" 200 894 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:09:53:47 +0000] "GET /clients HTTP/1.1" 200 4238 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+{"ts": "2026-11-03T09:53:49+00:00", "event": "login", "user": "tom", "ip": "192.0.2.13", "outcome": "success", "geo": {"city": "Bengaluru", "lat": 12.97, "lon": 77.59}}
+192.0.2.13 - tom [03/Nov/2026:09:54:17 +0000] "GET /clients HTTP/1.1" 200 8843 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+{"ts": "2026-11-03T09:56:37+00:00", "event": "login", "user": "sara", "ip": "192.0.2.15", "outcome": "success", "geo": {"city": "Pune", "lat": 18.52, "lon": 73.86}}
+192.0.2.11 - - [03/Nov/2026:09:56:51 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 2236 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:09:56:58 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3730 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:09:57:01 +0000] "GET /static/app.js HTTP/1.1" 200 9000 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - - [03/Nov/2026:09:57:21 +0000] "GET /search?q=october+report HTTP/1.1" 404 5525 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:09:59:18 +0000] "GET / HTTP/1.1" 200 7804 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:09:59:43 +0000] "GET /help HTTP/1.1" 200 6368 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:10:01:58 +0000] "GET /search?q=october+report HTTP/1.1" 200 1572 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:10:02:31 +0000] "GET /invoices/18 HTTP/1.1" 200 2446 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:10:03:16 +0000] "GET /clients HTTP/1.1" 200 6287 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:10:04:34 +0000] "GET /clients HTTP/1.1" 200 1226 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:10:04:40 +0000] "GET /search?q=october+report HTTP/1.1" 200 5172 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:10:06:02 +0000] "GET / HTTP/1.1" 200 6242 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:10:07:26 +0000] "GET /invoices/18 HTTP/1.1" 200 7453 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:10:07:39 +0000] "GET /invoices/18 HTTP/1.1" 200 1471 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:10:08:44 +0000] "GET /static/app.js HTTP/1.1" 200 6379 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:10:09:04 +0000] "GET /invoices HTTP/1.1" 404 5281 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:10:09:29 +0000] "GET /help HTTP/1.1" 200 7565 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:10:10:00 +0000] "GET /search?q=O%27Brien+and+Sons HTTP/1.1" 200 7001 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:10:10:40 +0000] "GET /search?q=select+a+union+bank HTTP/1.1" 200 6132 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:10:11:20 +0000] "GET /search?q=how+to+update+or+delete+a+client HTTP/1.1" 200 4744 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:10:11:50 +0000] "GET /help HTTP/1.1" 200 3548 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:10:12:00 +0000] "GET /search?q=price+%3C500 HTTP/1.1" 200 8118 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:10:12:43 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 8034 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:10:14:08 +0000] "GET /invoices/18 HTTP/1.1" 200 2542 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:10:15:07 +0000] "GET /invoices/18 HTTP/1.1" 200 1414 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:10:16:42 +0000] "GET /invoices HTTP/1.1" 200 4966 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:10:17:35 +0000] "GET / HTTP/1.1" 200 7369 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:10:18:02 +0000] "GET /help HTTP/1.1" 200 6900 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:10:18:15 +0000] "GET /invoices/18 HTTP/1.1" 200 1006 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:10:19:35 +0000] "GET /static/app.js HTTP/1.1" 200 1930 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:10:20:20 +0000] "GET /invoices HTTP/1.1" 200 8240 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:10:21:32 +0000] "GET /help HTTP/1.1" 200 5279 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:10:23:18 +0000] "GET /search?q=october+report HTTP/1.1" 200 3150 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:10:25:22 +0000] "GET /search?q=october+report HTTP/1.1" 200 6550 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:10:28:28 +0000] "GET /search?q=october+report HTTP/1.1" 200 4453 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:10:29:14 +0000] "GET /help HTTP/1.1" 200 4835 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+2026-11-03T10:30:00+00:00 web-1 sudo:   asha : 1 incorrect password attempt ; TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/apt update
+192.0.2.13 - - [03/Nov/2026:10:30:30 +0000] "GET /help HTTP/1.1" 200 7031 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+2026-11-03T10:31:00+00:00 web-1 sudo:   asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/apt update
+192.0.2.15 - sara [03/Nov/2026:10:32:49 +0000] "GET /search?q=october+report HTTP/1.1" 200 6864 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - sara [03/Nov/2026:10:33:57 +0000] "GET /clients HTTP/1.1" 200 2892 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:10:34:56 +0000] "GET /help HTTP/1.1" 200 6369 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:10:37:15 +0000] "GET /invoices/18 HTTP/1.1" 200 5698 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:10:37:34 +0000] "GET /invoices/18 HTTP/1.1" 200 5220 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:10:38:11 +0000] "GET /static/app.js HTTP/1.1" 200 8275 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:10:38:24 +0000] "GET /invoices HTTP/1.1" 200 2773 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:10:38:39 +0000] "GET /static/app.js HTTP/1.1" 200 5109 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:10:38:51 +0000] "GET /static/app.js HTTP/1.1" 200 3389 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:10:39:20 +0000] "GET /search?q=october+report HTTP/1.1" 200 6969 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:10:39:51 +0000] "GET /static/app.js HTTP/1.1" 200 7931 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:10:40:47 +0000] "GET /invoices HTTP/1.1" 200 2353 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:10:41:00 +0000] "GET /help HTTP/1.1" 200 6193 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:10:45:47 +0000] "GET /invoices/18 HTTP/1.1" 200 1644 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:10:45:58 +0000] "GET /static/app.js HTTP/1.1" 404 2264 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:10:45:58 +0000] "GET /search?q=october+report HTTP/1.1" 200 1560 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:10:46:13 +0000] "GET /invoices HTTP/1.1" 200 4301 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:10:48:20 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 6091 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:10:48:49 +0000] "GET /search?q=october+report HTTP/1.1" 304 939 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:10:49:35 +0000] "GET / HTTP/1.1" 200 7434 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:10:49:35 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3797 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:10:50:08 +0000] "GET /search?q=october+report HTTP/1.1" 200 4304 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:10:50:22 +0000] "GET / HTTP/1.1" 200 8176 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:10:51:58 +0000] "GET /search?q=october+report HTTP/1.1" 200 6867 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:10:53:28 +0000] "GET / HTTP/1.1" 200 6691 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:10:53:59 +0000] "GET /invoices HTTP/1.1" 200 1648 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:10:54:08 +0000] "GET /search?q=october+report HTTP/1.1" 200 8453 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:10:54:36 +0000] "GET / HTTP/1.1" 200 4235 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:10:59:06 +0000] "GET / HTTP/1.1" 200 4106 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:10:59:11 +0000] "GET /help HTTP/1.1" 200 1279 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:10:59:13 +0000] "GET /invoices HTTP/1.1" 200 594 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+{"ts": "2026-11-03T11:00:00+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:00:20+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+192.0.2.14 - - [03/Nov/2026:11:00:25 +0000] "GET /invoices HTTP/1.1" 200 1871 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+{"ts": "2026-11-03T11:00:40+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:01:00+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:01:20+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:01:40+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:02:00+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:02:20+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:02:40+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:03:00+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+192.0.2.11 - ravi [03/Nov/2026:11:03:14 +0000] "GET /search?q=october+report HTTP/1.1" 200 3707 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+{"ts": "2026-11-03T11:03:20+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+{"ts": "2026-11-03T11:03:40+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "failure"}
+192.0.2.14 - li [03/Nov/2026:11:03:41 +0000] "GET /invoices HTTP/1.1" 200 2065 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:11:03:46 +0000] "GET /search?q=october+report HTTP/1.1" 304 3587 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:11:04:49 +0000] "GET / HTTP/1.1" 200 654 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+{"ts": "2026-11-03T11:05:00+00:00", "event": "login", "user": "ravi", "ip": "203.0.113.20", "outcome": "success"}
+192.0.2.11 - - [03/Nov/2026:11:05:33 +0000] "GET /clients HTTP/1.1" 200 4838 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:11:05:42 +0000] "GET / HTTP/1.1" 200 7666 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:11:06:14 +0000] "GET /help HTTP/1.1" 200 6564 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:11:08:32 +0000] "GET /invoices/18 HTTP/1.1" 200 5376 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:11:08:47 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3694 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:11:10:14 +0000] "GET / HTTP/1.1" 200 7571 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:11:13:16 +0000] "GET /help HTTP/1.1" 200 657 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:11:14:52 +0000] "GET /clients HTTP/1.1" 200 1639 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:11:16:05 +0000] "GET /invoices HTTP/1.1" 200 2325 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:11:18:57 +0000] "GET /search?q=october+report HTTP/1.1" 404 6525 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:11:19:24 +0000] "GET / HTTP/1.1" 200 6928 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:11:20:25 +0000] "GET /clients HTTP/1.1" 200 6796 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - - [03/Nov/2026:11:21:18 +0000] "GET /static/app.js HTTP/1.1" 200 4606 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:11:23:41 +0000] "GET /help HTTP/1.1" 200 4666 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:11:23:43 +0000] "GET /invoices HTTP/1.1" 200 7578 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:11:26:07 +0000] "GET /invoices HTTP/1.1" 200 8618 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:11:26:58 +0000] "GET /search?q=october+report HTTP/1.1" 200 1250 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:11:28:03 +0000] "GET /static/app.js HTTP/1.1" 304 5740 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+2026-11-03T11:30:00+00:00 web-1 usermod[5316]: add 'li' to group 'docker' by 'root'
+192.0.2.11 - ravi [03/Nov/2026:11:30:36 +0000] "GET /invoices HTTP/1.1" 200 4581 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:11:32:40 +0000] "GET /static/app.js HTTP/1.1" 200 7073 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:11:32:56 +0000] "GET /static/app.js HTTP/1.1" 304 7357 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:11:33:27 +0000] "GET /search?q=october+report HTTP/1.1" 200 8270 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:11:33:28 +0000] "GET /clients HTTP/1.1" 200 2878 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:11:33:31 +0000] "GET /invoices HTTP/1.1" 200 7765 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:11:34:50 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 4087 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:11:37:09 +0000] "GET /invoices HTTP/1.1" 200 4221 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:11:38:36 +0000] "GET /invoices HTTP/1.1" 200 7742 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:11:39:04 +0000] "GET /invoices HTTP/1.1" 404 4928 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:11:42:52 +0000] "GET /invoices/18 HTTP/1.1" 200 211 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:11:44:33 +0000] "GET /invoices/18 HTTP/1.1" 200 2641 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:11:45:32 +0000] "GET /search?q=october+report HTTP/1.1" 304 5152 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:11:45:36 +0000] "GET /invoices HTTP/1.1" 200 1484 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:11:47:37 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 7206 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:11:47:55 +0000] "GET /invoices HTTP/1.1" 200 2764 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:11:48:21 +0000] "GET /help HTTP/1.1" 200 3309 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:11:49:04 +0000] "GET /invoices/18 HTTP/1.1" 200 7644 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:11:50:04 +0000] "GET /search?q=october+report HTTP/1.1" 200 2992 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:11:50:35 +0000] "GET /clients HTTP/1.1" 200 2179 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:11:52:01 +0000] "GET / HTTP/1.1" 404 1175 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:11:52:05 +0000] "GET /help HTTP/1.1" 200 6843 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:11:54:35 +0000] "GET /search?q=october+report HTTP/1.1" 200 5801 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:11:54:48 +0000] "GET /static/app.js HTTP/1.1" 200 6259 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:11:57:28 +0000] "GET /invoices HTTP/1.1" 200 5309 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:11:58:59 +0000] "GET /search?q=october+report HTTP/1.1" 200 3713 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:11:59:16 +0000] "GET /clients HTTP/1.1" 200 2209 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:12:00:18 +0000] "GET /invoices HTTP/1.1" 200 5503 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:12:01:52 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 5873 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:12:02:09 +0000] "GET /invoices HTTP/1.1" 200 6979 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:12:02:28 +0000] "GET /search?q=october+report HTTP/1.1" 200 4937 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:12:03:56 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 6164 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:12:07:01 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 7389 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:12:07:20 +0000] "GET /search?q=october+report HTTP/1.1" 200 4758 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:12:09:42 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 4519 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+203.0.113.41 - - [03/Nov/2026:12:10:00 +0000] "GET /search?q=1%27+OR+%271%27%3D%271 HTTP/1.1" 500 869 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+203.0.113.41 - - [03/Nov/2026:12:10:06 +0000] "GET /search?q=1+UNION+SELECT+name%2Cpass+FROM+users-- HTTP/1.1" 200 4861 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+203.0.113.41 - - [03/Nov/2026:12:10:12 +0000] "GET /search?q=x%27%3B+DROP+TABLE+invoices%3B-- HTTP/1.1" 200 4997 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+203.0.113.41 - - [03/Nov/2026:12:10:18 +0000] "GET /search?q=1+AND+SLEEP%285%29 HTTP/1.1" 200 1825 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+203.0.113.41 - - [03/Nov/2026:12:10:24 +0000] "GET /search?q=1%27+ORDER+BY+9-- HTTP/1.1" 200 3242 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:12:10:40 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 5467 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:12:12:40 +0000] "GET /help HTTP/1.1" 200 5482 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:12:13:38 +0000] "GET /search?q=october+report HTTP/1.1" 404 3695 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:12:15:46 +0000] "GET /invoices/18 HTTP/1.1" 200 797 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:12:15:59 +0000] "GET / HTTP/1.1" 304 481 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:12:16:17 +0000] "GET /static/app.js HTTP/1.1" 200 6536 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:12:17:13 +0000] "GET /clients HTTP/1.1" 200 1674 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:12:23:09 +0000] "GET /search?q=october+report HTTP/1.1" 200 6141 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:12:24:37 +0000] "GET / HTTP/1.1" 200 1891 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:12:25:46 +0000] "GET /search?q=october+report HTTP/1.1" 200 2345 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:12:26:50 +0000] "GET /invoices/18 HTTP/1.1" 304 2662 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:12:27:33 +0000] "GET /help HTTP/1.1" 304 3309 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:12:28:54 +0000] "GET /api/invoices?page=2 HTTP/1.1" 404 6283 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:12:29:55 +0000] "GET /invoices/18 HTTP/1.1" 200 8238 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+{"ts": "2026-11-03T12:30:00+00:00", "event": "login", "user": "meena", "ip": "192.0.2.90", "outcome": "success", "geo": {"city": "Mumbai", "lat": 19.08, "lon": 72.88}}
+192.0.2.13 - tom [03/Nov/2026:12:30:41 +0000] "GET /invoices HTTP/1.1" 200 684 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:12:33:19 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 2507 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:12:33:20 +0000] "GET /clients HTTP/1.1" 200 8388 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:12:34:03 +0000] "GET / HTTP/1.1" 200 355 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:12:34:35 +0000] "GET /help HTTP/1.1" 200 8415 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:12:34:36 +0000] "GET /clients HTTP/1.1" 200 5095 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:12:34:43 +0000] "GET /static/app.js HTTP/1.1" 200 7105 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:12:35:23 +0000] "GET / HTTP/1.1" 200 1563 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - - [03/Nov/2026:12:37:44 +0000] "GET /search?q=october+report HTTP/1.1" 200 376 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:12:38:46 +0000] "GET /clients HTTP/1.1" 200 5385 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:12:39:23 +0000] "GET /static/app.js HTTP/1.1" 200 3985 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:12:41:15 +0000] "GET /invoices/18 HTTP/1.1" 304 7440 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:12:42:47 +0000] "GET / HTTP/1.1" 200 6940 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:12:43:35 +0000] "GET /search?q=october+report HTTP/1.1" 200 3660 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - sara [03/Nov/2026:12:44:24 +0000] "GET /invoices/18 HTTP/1.1" 404 8109 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:12:44:31 +0000] "GET /api/invoices?page=2 HTTP/1.1" 404 6888 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:12:44:59 +0000] "GET /invoices/18 HTTP/1.1" 200 2749 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:12:52:49 +0000] "GET /search?q=october+report HTTP/1.1" 200 6591 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:12:53:19 +0000] "GET /invoices/18 HTTP/1.1" 200 2342 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - sara [03/Nov/2026:12:56:06 +0000] "GET /help HTTP/1.1" 200 4004 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:12:56:07 +0000] "GET /static/app.js HTTP/1.1" 404 6878 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:12:56:18 +0000] "GET / HTTP/1.1" 200 2404 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:12:56:31 +0000] "GET /invoices HTTP/1.1" 200 6933 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:12:56:34 +0000] "GET /help HTTP/1.1" 304 7445 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:12:58:26 +0000] "GET /invoices HTTP/1.1" 200 3032 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:12:58:28 +0000] "GET / HTTP/1.1" 200 1158 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:12:59:33 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 4162 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:12:59:53 +0000] "GET /search?q=october+report HTTP/1.1" 200 4678 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:13:00:21 +0000] "GET /clients HTTP/1.1" 200 6653 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:13:01:19 +0000] "GET /static/app.js HTTP/1.1" 200 3338 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:13:01:39 +0000] "GET / HTTP/1.1" 200 5047 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:13:03:30 +0000] "GET / HTTP/1.1" 200 8454 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:13:04:18 +0000] "GET /static/app.js HTTP/1.1" 200 2526 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:13:04:25 +0000] "GET /invoices/18 HTTP/1.1" 200 760 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+203.0.113.42 - - [03/Nov/2026:13:05:00 +0000] "GET /search?q=%3Cscript%3Ealert%281%29%3C/script%3E HTTP/1.1" 200 6644 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+203.0.113.42 - - [03/Nov/2026:13:05:08 +0000] "GET /search?q=%22%3E%3Cimg%20src%3Dx%20onerror%3Dalert%281%29%3E HTTP/1.1" 200 4324 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+203.0.113.42 - - [03/Nov/2026:13:05:16 +0000] "GET /search?q=javascript%3Aalert%28document.cookie%29 HTTP/1.1" 200 2177 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:13:08:13 +0000] "GET / HTTP/1.1" 200 5476 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:13:12:39 +0000] "GET /invoices/18 HTTP/1.1" 304 5222 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:13:14:52 +0000] "GET /invoices/18 HTTP/1.1" 200 3001 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:13:16:44 +0000] "GET /search?q=october+report HTTP/1.1" 200 4867 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:13:16:48 +0000] "GET /static/app.js HTTP/1.1" 200 4853 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:13:17:03 +0000] "GET /search?q=october+report HTTP/1.1" 200 4065 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:13:17:07 +0000] "GET /search?q=october+report HTTP/1.1" 200 7440 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:13:18:00 +0000] "GET /clients HTTP/1.1" 200 5214 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - sara [03/Nov/2026:13:18:50 +0000] "GET /search?q=october+report HTTP/1.1" 200 2168 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:13:19:03 +0000] "GET /static/app.js HTTP/1.1" 200 6476 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:13:20:17 +0000] "GET /search?q=october+report HTTP/1.1" 200 2671 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - sara [03/Nov/2026:13:21:56 +0000] "GET /invoices HTTP/1.1" 200 7119 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:13:23:05 +0000] "GET /api/invoices?page=2 HTTP/1.1" 404 3240 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:13:24:15 +0000] "GET / HTTP/1.1" 304 5545 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:13:24:36 +0000] "GET /search?q=october+report HTTP/1.1" 200 5717 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:13:25:26 +0000] "GET / HTTP/1.1" 200 6289 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:13:27:01 +0000] "GET /search?q=october+report HTTP/1.1" 200 2211 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:13:28:35 +0000] "GET /invoices/18 HTTP/1.1" 200 3253 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:13:29:00 +0000] "GET /search?q=october+report HTTP/1.1" 200 5765 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:13:29:35 +0000] "GET /help HTTP/1.1" 304 3087 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:13:29:42 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 8634 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:13:30:45 +0000] "GET /invoices HTTP/1.1" 200 7435 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - - [03/Nov/2026:13:32:18 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 8617 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:13:33:40 +0000] "GET /clients HTTP/1.1" 200 580 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:13:34:04 +0000] "GET /clients HTTP/1.1" 200 7873 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:13:34:33 +0000] "GET /search?q=october+report HTTP/1.1" 200 2688 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:13:34:52 +0000] "GET /static/app.js HTTP/1.1" 200 5796 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:13:35:03 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3207 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:13:35:43 +0000] "GET /help HTTP/1.1" 200 4289 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:13:36:47 +0000] "GET /search?q=october+report HTTP/1.1" 304 7296 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:13:37:25 +0000] "GET /api/invoices?page=2 HTTP/1.1" 304 8603 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:13:39:36 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 6787 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:13:40:10 +0000] "GET /help HTTP/1.1" 200 3611 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:13:40:43 +0000] "GET /help HTTP/1.1" 200 6612 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:13:42:06 +0000] "GET /clients HTTP/1.1" 200 7232 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:13:42:24 +0000] "GET /help HTTP/1.1" 200 8520 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:13:44:13 +0000] "GET /invoices/18 HTTP/1.1" 200 783 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:13:44:15 +0000] "GET /help HTTP/1.1" 200 3223 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:13:45:34 +0000] "GET /invoices/18 HTTP/1.1" 200 7346 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:13:46:32 +0000] "GET /static/app.js HTTP/1.1" 200 4601 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:13:47:12 +0000] "GET / HTTP/1.1" 200 3119 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:13:49:22 +0000] "GET /clients HTTP/1.1" 304 6741 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:13:50:43 +0000] "GET /search?q=october+report HTTP/1.1" 200 2421 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:13:55:02 +0000] "GET /static/app.js HTTP/1.1" 200 6791 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:13:55:07 +0000] "GET /invoices/18 HTTP/1.1" 200 4689 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:13:57:38 +0000] "GET /invoices/18 HTTP/1.1" 200 7206 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:13:57:43 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 1149 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:13:58:30 +0000] "GET /api/invoices?page=2 HTTP/1.1" 304 8652 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:13:58:52 +0000] "GET /invoices/18 HTTP/1.1" 200 6336 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:13:58:53 +0000] "GET /invoices HTTP/1.1" 200 625 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:13:59:09 +0000] "GET /static/app.js HTTP/1.1" 200 5687 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:14:03:11 +0000] "GET /invoices/18 HTTP/1.1" 404 2823 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:14:03:57 +0000] "GET /invoices HTTP/1.1" 304 2835 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:14:04:37 +0000] "GET /help HTTP/1.1" 200 1279 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:14:04:57 +0000] "GET /search?q=october+report HTTP/1.1" 200 7708 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:14:04:58 +0000] "GET /invoices HTTP/1.1" 200 1742 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:14:06:05 +0000] "GET / HTTP/1.1" 200 883 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:14:07:14 +0000] "GET /search?q=october+report HTTP/1.1" 200 4999 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:14:10:47 +0000] "GET /help HTTP/1.1" 200 2895 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:14:12:06 +0000] "GET /search?q=october+report HTTP/1.1" 200 4845 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:14:13:33 +0000] "GET /invoices HTTP/1.1" 200 1052 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:14:14:37 +0000] "GET /static/app.js HTTP/1.1" 200 3246 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:14:15:42 +0000] "GET /clients HTTP/1.1" 200 6030 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:14:17:11 +0000] "GET /static/app.js HTTP/1.1" 200 5727 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:14:17:43 +0000] "GET /help HTTP/1.1" 200 6065 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:14:20:33 +0000] "GET /invoices HTTP/1.1" 200 4359 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:14:23:21 +0000] "GET / HTTP/1.1" 200 900 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:14:23:35 +0000] "GET /clients HTTP/1.1" 200 7328 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:14:25:56 +0000] "GET /clients HTTP/1.1" 200 5798 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:14:26:26 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3181 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:14:26:52 +0000] "GET / HTTP/1.1" 200 1226 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:14:27:40 +0000] "GET /search?q=october+report HTTP/1.1" 200 4351 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:14:28:48 +0000] "GET /static/app.js HTTP/1.1" 200 7674 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:14:31:16 +0000] "GET /clients HTTP/1.1" 200 8585 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:14:32:12 +0000] "GET / HTTP/1.1" 200 6659 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:14:32:52 +0000] "GET /invoices HTTP/1.1" 200 7522 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:14:33:54 +0000] "GET /search?q=october+report HTTP/1.1" 200 6093 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:14:34:33 +0000] "GET /static/app.js HTTP/1.1" 200 6241 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:14:36:02 +0000] "GET /static/app.js HTTP/1.1" 200 2797 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:14:37:00 +0000] "GET /search?q=october+report HTTP/1.1" 200 3175 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:14:37:32 +0000] "GET / HTTP/1.1" 200 6838 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:14:38:51 +0000] "GET /invoices HTTP/1.1" 200 3971 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:14:39:45 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 1433 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:14:39:55 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 2133 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:14:40:34 +0000] "GET / HTTP/1.1" 200 8100 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:14:44:25 +0000] "GET /help HTTP/1.1" 200 3633 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:14:45:11 +0000] "GET /search?q=october+report HTTP/1.1" 200 3841 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:14:45:35 +0000] "GET /clients HTTP/1.1" 200 6396 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:14:46:38 +0000] "GET /invoices/18 HTTP/1.1" 404 4877 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:14:48:41 +0000] "GET /invoices HTTP/1.1" 304 7237 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:14:49:26 +0000] "GET /invoices HTTP/1.1" 404 6031 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:14:49:57 +0000] "GET /help HTTP/1.1" 200 5909 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:14:50:29 +0000] "GET /clients HTTP/1.1" 200 8868 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:14:50:55 +0000] "GET /invoices/18 HTTP/1.1" 200 4687 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:14:50:57 +0000] "GET /help HTTP/1.1" 404 5435 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:14:55:15 +0000] "GET /help HTTP/1.1" 304 5151 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:14:57:07 +0000] "GET /static/app.js HTTP/1.1" 200 3452 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:14:58:17 +0000] "GET /invoices HTTP/1.1" 200 4027 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:14:59:18 +0000] "GET /help HTTP/1.1" 200 1417 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:14:59:47 +0000] "GET /help HTTP/1.1" 200 5633 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+{"ts": "2026-11-03T15:00:00+00:00", "event": "login", "user": "li", "ip": "192.0.2.14", "outcome": "success", "geo": {"city": "Singapore", "lat": 1.35, "lon": 103.82}}
+192.0.2.11 - ravi [03/Nov/2026:15:00:54 +0000] "GET /invoices HTTP/1.1" 200 7732 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:15:02:44 +0000] "GET / HTTP/1.1" 200 2571 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:15:03:41 +0000] "GET /invoices/18 HTTP/1.1" 200 1387 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:15:04:40 +0000] "GET /invoices/18 HTTP/1.1" 200 3214 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:15:07:19 +0000] "GET /search?q=october+report HTTP/1.1" 200 6893 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:15:11:25 +0000] "GET / HTTP/1.1" 200 291 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:15:13:34 +0000] "GET / HTTP/1.1" 200 880 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:15:14:01 +0000] "GET /help HTTP/1.1" 200 7639 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:15:15:45 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 331 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:15:16:26 +0000] "GET /help HTTP/1.1" 200 4344 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - sara [03/Nov/2026:15:19:40 +0000] "GET /invoices/18 HTTP/1.1" 200 3389 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:15:20:18 +0000] "GET /clients HTTP/1.1" 304 3910 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:15:22:01 +0000] "GET /static/app.js HTTP/1.1" 200 7618 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:15:22:39 +0000] "GET /invoices/18 HTTP/1.1" 200 354 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+{"ts": "2026-11-03T15:22:50+00:00", "event": "login", "user": "tom", "ip": "192.0.2.13", "outcome": "success", "geo": {"city": "Bengaluru", "lat": 12.97, "lon": 77.59}}
+192.0.2.12 - - [03/Nov/2026:15:23:15 +0000] "GET /static/app.js HTTP/1.1" 200 4411 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:15:24:10 +0000] "GET /help HTTP/1.1" 200 8065 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:15:25:58 +0000] "GET /invoices HTTP/1.1" 304 4043 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:15:25:59 +0000] "GET / HTTP/1.1" 200 8390 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:15:26:49 +0000] "GET /search?q=october+report HTTP/1.1" 200 3509 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:15:26:55 +0000] "GET /search?q=october+report HTTP/1.1" 200 7036 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:15:29:21 +0000] "GET /invoices HTTP/1.1" 200 634 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:15:30:48 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 5482 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:15:31:33 +0000] "GET /static/app.js HTTP/1.1" 200 2113 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:15:32:48 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 723 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:15:35:44 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 7964 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:15:36:08 +0000] "GET /clients HTTP/1.1" 200 6269 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:15:36:17 +0000] "GET /help HTTP/1.1" 200 8701 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - li [03/Nov/2026:15:37:50 +0000] "GET /clients HTTP/1.1" 200 6725 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:15:37:51 +0000] "GET /help HTTP/1.1" 200 4601 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+{"ts": "2026-11-03T15:40:00+00:00", "event": "login", "user": "li", "ip": "203.0.113.99", "outcome": "success", "geo": {"city": "Sao Paulo", "lat": -23.55, "lon": -46.63}}
+192.0.2.14 - - [03/Nov/2026:15:41:42 +0000] "GET / HTTP/1.1" 200 5797 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:15:42:55 +0000] "GET /help HTTP/1.1" 200 5363 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:15:43:27 +0000] "GET /search?q=october+report HTTP/1.1" 200 2925 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:15:43:37 +0000] "GET /static/app.js HTTP/1.1" 200 8948 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:15:43:48 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 7653 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:15:44:38 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 2498 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:15:45:30 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3155 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:15:47:35 +0000] "GET / HTTP/1.1" 200 3481 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:15:47:36 +0000] "GET /search?q=october+report HTTP/1.1" 200 3651 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:15:49:02 +0000] "GET / HTTP/1.1" 200 580 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:15:51:34 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3556 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:15:51:46 +0000] "GET /invoices/18 HTTP/1.1" 200 8965 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:15:52:24 +0000] "GET /clients HTTP/1.1" 200 7289 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:15:53:00 +0000] "GET / HTTP/1.1" 200 7400 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:15:53:54 +0000] "GET / HTTP/1.1" 200 6768 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:15:55:29 +0000] "GET /invoices HTTP/1.1" 200 2550 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:15:58:43 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 4784 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:15:59:09 +0000] "GET /invoices HTTP/1.1" 200 3687 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:16:01:30 +0000] "GET /search?q=october+report HTTP/1.1" 200 1159 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:16:03:26 +0000] "GET /invoices/18 HTTP/1.1" 200 776 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:16:03:46 +0000] "GET /invoices/18 HTTP/1.1" 200 3425 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - - [03/Nov/2026:16:05:32 +0000] "GET /search?q=october+report HTTP/1.1" 200 2159 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:16:06:05 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 8803 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:16:06:56 +0000] "GET /search?q=october+report HTTP/1.1" 200 7246 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:16:07:27 +0000] "GET / HTTP/1.1" 404 5844 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:16:07:44 +0000] "GET /help HTTP/1.1" 200 5007 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:16:12:06 +0000] "GET /static/app.js HTTP/1.1" 304 6233 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:16:13:19 +0000] "GET / HTTP/1.1" 200 8821 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:16:14:05 +0000] "GET /static/app.js HTTP/1.1" 200 4620 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:16:16:27 +0000] "GET /clients HTTP/1.1" 200 6189 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:16:18:18 +0000] "GET /clients HTTP/1.1" 200 8348 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:16:18:36 +0000] "GET / HTTP/1.1" 304 6355 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - - [03/Nov/2026:16:19:34 +0000] "GET /clients HTTP/1.1" 200 5946 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:16:19:37 +0000] "GET /invoices/18 HTTP/1.1" 304 8055 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:16:19:45 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 8107 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.77 - guest7 [03/Nov/2026:16:20:00 +0000] "GET /admin HTTP/1.1" 403 4946 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.77 - guest7 [03/Nov/2026:16:20:12 +0000] "GET /admin/users HTTP/1.1" 403 4885 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.77 - guest7 [03/Nov/2026:16:20:24 +0000] "GET /api/admin/keys HTTP/1.1" 403 2363 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.77 - guest7 [03/Nov/2026:16:20:36 +0000] "GET /internal/metrics HTTP/1.1" 403 6482 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.77 - guest7 [03/Nov/2026:16:20:48 +0000] "GET /admin/export HTTP/1.1" 403 6296 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - sara [03/Nov/2026:16:21:49 +0000] "GET /clients HTTP/1.1" 200 4431 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:16:21:55 +0000] "GET /invoices/18 HTTP/1.1" 304 4291 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.77 - guest7 [03/Nov/2026:16:22:00 +0000] "GET /admin/backup HTTP/1.1" 200 1964 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:16:22:42 +0000] "GET /invoices/18 HTTP/1.1" 200 3903 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - - [03/Nov/2026:16:23:10 +0000] "GET /clients HTTP/1.1" 200 1355 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:16:24:22 +0000] "GET /invoices HTTP/1.1" 200 8581 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:16:25:12 +0000] "GET /invoices/18 HTTP/1.1" 200 5520 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:16:26:31 +0000] "GET /static/app.js HTTP/1.1" 200 6717 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:16:29:04 +0000] "GET /help HTTP/1.1" 200 7656 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:16:31:02 +0000] "GET /invoices HTTP/1.1" 304 5140 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:16:31:32 +0000] "GET /invoices/18 HTTP/1.1" 200 8949 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:16:32:06 +0000] "GET /search?q=october+report HTTP/1.1" 200 7600 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:16:32:14 +0000] "GET /clients HTTP/1.1" 200 6213 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:16:32:24 +0000] "GET /invoices/18 HTTP/1.1" 200 3664 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:16:32:35 +0000] "GET /invoices/18 HTTP/1.1" 200 1345 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:16:32:49 +0000] "GET /api/invoices?page=2 HTTP/1.1" 304 1144 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:16:33:05 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 2221 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:16:33:28 +0000] "GET /invoices HTTP/1.1" 200 5232 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:16:34:18 +0000] "GET /help HTTP/1.1" 200 400 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:16:34:25 +0000] "GET /invoices/18 HTTP/1.1" 200 710 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:16:35:26 +0000] "GET /static/app.js HTTP/1.1" 200 4400 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:16:36:56 +0000] "GET /search?q=october+report HTTP/1.1" 200 6163 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:16:36:56 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 3025 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:16:37:59 +0000] "GET /help HTTP/1.1" 200 6535 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:16:38:03 +0000] "GET /static/app.js HTTP/1.1" 200 6351 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - - [03/Nov/2026:16:39:15 +0000] "GET /invoices/18 HTTP/1.1" 200 6352 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:16:39:31 +0000] "GET /help HTTP/1.1" 200 5318 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:16:40:19 +0000] "GET /invoices/18 HTTP/1.1" 200 5472 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:16:41:45 +0000] "GET /invoices HTTP/1.1" 200 1577 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:16:43:06 +0000] "GET /invoices HTTP/1.1" 200 7346 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - - [03/Nov/2026:16:43:11 +0000] "GET /search?q=october+report HTTP/1.1" 200 7820 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:16:44:25 +0000] "GET / HTTP/1.1" 200 1878 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:16:52:22 +0000] "GET /invoices HTTP/1.1" 200 4339 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:16:53:21 +0000] "GET /clients HTTP/1.1" 200 1142 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:16:53:38 +0000] "GET / HTTP/1.1" 200 3729 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:16:55:41 +0000] "GET / HTTP/1.1" 200 1324 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:17:00:12 +0000] "GET / HTTP/1.1" 200 7287 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:17:00:38 +0000] "GET /static/app.js HTTP/1.1" 200 3008 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:17:00:58 +0000] "GET /invoices HTTP/1.1" 200 314 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - meena [03/Nov/2026:17:01:56 +0000] "GET /invoices HTTP/1.1" 200 3556 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:17:05:14 +0000] "GET /clients HTTP/1.1" 200 6135 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:17:06:23 +0000] "GET / HTTP/1.1" 404 7986 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:17:07:40 +0000] "GET /invoices HTTP/1.1" 200 1477 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:17:15:50 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 6840 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:17:16:28 +0000] "GET / HTTP/1.1" 200 7848 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:17:16:36 +0000] "GET /static/app.js HTTP/1.1" 200 1428 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:17:17:19 +0000] "GET / HTTP/1.1" 200 6915 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:17:19:59 +0000] "GET /search?q=october+report HTTP/1.1" 200 8698 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:17:24:13 +0000] "GET /static/app.js HTTP/1.1" 200 1186 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:17:24:54 +0000] "GET / HTTP/1.1" 200 8351 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:17:24:55 +0000] "GET /api/invoices?page=2 HTTP/1.1" 304 8072 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:17:26:16 +0000] "GET /static/app.js HTTP/1.1" 404 2122 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:17:27:31 +0000] "GET / HTTP/1.1" 200 366 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:17:28:38 +0000] "GET /search?q=october+report HTTP/1.1" 200 3587 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - - [03/Nov/2026:17:28:49 +0000] "GET / HTTP/1.1" 200 6172 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:17:31:12 +0000] "GET / HTTP/1.1" 200 2137 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:17:31:50 +0000] "GET /search?q=october+report HTTP/1.1" 200 4869 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:17:32:05 +0000] "GET /invoices HTTP/1.1" 200 1012 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:17:34:21 +0000] "GET /static/app.js HTTP/1.1" 200 2817 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:17:35:58 +0000] "GET /static/app.js HTTP/1.1" 200 6385 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:17:36:14 +0000] "GET /clients HTTP/1.1" 200 1166 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:17:36:41 +0000] "GET / HTTP/1.1" 200 4620 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:17:36:56 +0000] "GET /invoices HTTP/1.1" 404 695 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:17:37:38 +0000] "GET /invoices HTTP/1.1" 200 7294 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:17:41:58 +0000] "GET /static/app.js HTTP/1.1" 200 5593 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:17:43:11 +0000] "GET /clients HTTP/1.1" 304 3228 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - tom [03/Nov/2026:17:46:41 +0000] "GET /invoices/18 HTTP/1.1" 200 8441 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:17:47:22 +0000] "GET / HTTP/1.1" 304 1296 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:17:49:35 +0000] "GET /search?q=october+report HTTP/1.1" 200 1446 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:17:51:33 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 5699 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:17:53:31 +0000] "GET /search?q=october+report HTTP/1.1" 200 2614 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:17:54:07 +0000] "GET /api/invoices?page=2 HTTP/1.1" 304 6661 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:17:54:14 +0000] "GET / HTTP/1.1" 200 4971 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:17:54:52 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 8707 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - - [03/Nov/2026:17:56:23 +0000] "GET /invoices HTTP/1.1" 200 2532 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:17:58:59 +0000] "GET / HTTP/1.1" 200 8261 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.12 - - [03/Nov/2026:18:00:01 +0000] "GET /invoices/18 HTTP/1.1" 404 2162 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - sara [03/Nov/2026:18:00:02 +0000] "GET /search?q=october+report HTTP/1.1" 200 8580 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:18:02:28 +0000] "GET / HTTP/1.1" 304 2686 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - - [03/Nov/2026:18:03:07 +0000] "GET /search?q=october+report HTTP/1.1" 200 6228 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - - [03/Nov/2026:18:04:11 +0000] "GET /clients HTTP/1.1" 200 6898 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - asha [03/Nov/2026:18:09:21 +0000] "GET /help HTTP/1.1" 304 4701 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:18:10:26 +0000] "GET /invoices HTTP/1.1" 200 1153 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - - [03/Nov/2026:18:12:16 +0000] "GET /invoices/18 HTTP/1.1" 200 2036 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:18:12:20 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 1355 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:18:12:52 +0000] "GET /help HTTP/1.1" 304 7569 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.10 - asha [03/Nov/2026:18:16:44 +0000] "GET /help HTTP/1.1" 200 4228 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - sara [03/Nov/2026:18:17:39 +0000] "GET /invoices/18 HTTP/1.1" 200 4265 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:18:18:48 +0000] "GET /help HTTP/1.1" 200 3229 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:18:19:37 +0000] "GET /search?q=october+report HTTP/1.1" 200 6961 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:18:23:08 +0000] "GET /static/app.js HTTP/1.1" 200 259 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:18:23:37 +0000] "GET /static/app.js HTTP/1.1" 200 8245 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:18:23:44 +0000] "GET /invoices/18 HTTP/1.1" 200 8653 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:18:27:35 +0000] "GET /invoices/18 HTTP/1.1" 200 209 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:18:27:50 +0000] "GET /search?q=october+report HTTP/1.1" 200 6318 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:18:27:57 +0000] "GET /search?q=october+report HTTP/1.1" 200 7613 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:18:28:26 +0000] "GET /invoices/18 HTTP/1.1" 200 1628 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.15 - - [03/Nov/2026:18:30:05 +0000] "GET /invoices/18 HTTP/1.1" 200 493 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:18:33:24 +0000] "GET /invoices/18 HTTP/1.1" 200 6972 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.13 - - [03/Nov/2026:18:33:25 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 7073 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.10 - asha [03/Nov/2026:18:34:29 +0000] "GET /api/invoices?page=2 HTTP/1.1" 200 7087 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - - [03/Nov/2026:18:38:29 +0000] "GET /clients HTTP/1.1" 404 4011 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:18:38:47 +0000] "GET / HTTP/1.1" 200 3292 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.13 - tom [03/Nov/2026:18:39:24 +0000] "GET /static/app.js HTTP/1.1" 200 3981 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.15 - - [03/Nov/2026:18:39:44 +0000] "GET /invoices/18 HTTP/1.1" 200 4106 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - meena [03/Nov/2026:18:40:05 +0000] "GET / HTTP/1.1" 200 5487 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - - [03/Nov/2026:18:42:29 +0000] "GET /static/app.js HTTP/1.1" 200 7042 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.10 - - [03/Nov/2026:18:44:51 +0000] "GET / HTTP/1.1" 200 4923 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.12 - meena [03/Nov/2026:18:46:15 +0000] "GET /invoices HTTP/1.1" 200 5586 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - ravi [03/Nov/2026:18:46:46 +0000] "GET /help HTTP/1.1" 200 4893 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:18:50:10 +0000] "GET /static/app.js HTTP/1.1" 200 972 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.14 - li [03/Nov/2026:18:50:10 +0000] "GET /search?q=october+report HTTP/1.1" 304 1709 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.14 - - [03/Nov/2026:18:52:22 +0000] "GET /invoices HTTP/1.1" 200 1610 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.15 - - [03/Nov/2026:18:53:21 +0000] "GET /clients HTTP/1.1" 200 1084 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.14 - li [03/Nov/2026:18:53:33 +0000] "GET /invoices HTTP/1.1" 200 2961 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:18:54:10 +0000] "GET /invoices/18 HTTP/1.1" 200 5342 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.13 - tom [03/Nov/2026:18:54:22 +0000] "GET /clients HTTP/1.1" 404 4481 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/143.0"
+192.0.2.11 - ravi [03/Nov/2026:18:54:58 +0000] "GET /help HTTP/1.1" 200 3492 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.11 - - [03/Nov/2026:18:57:29 +0000] "GET /search?q=october+report HTTP/1.1" 404 5664 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 19_1 like Mac OS X) Safari/605"
+192.0.2.12 - - [03/Nov/2026:18:58:50 +0000] "GET /clients HTTP/1.1" 200 3446 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+192.0.2.11 - ravi [03/Nov/2026:18:59:25 +0000] "GET /clients HTTP/1.1" 200 2661 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/146.0"
+{"ts": "2026-11-03T19:00:00+00:00", "event": "login", "user": "sara", "ip": "203.0.113.60", "outcome": "failure"}
+{"ts": "2026-11-03T19:00:25+00:00", "event": "login", "user": "sara", "ip": "203.0.113.61", "outcome": "failure"}
+{"ts": "2026-11-03T19:00:50+00:00", "event": "login", "user": "sara", "ip": "203.0.113.62", "outcome": "failure"}
+{"ts": "2026-11-03T19:01:15+00:00", "event": "login", "user": "sara", "ip": "203.0.113.63", "outcome": "failure"}
+{"ts": "2026-11-03T19:01:40+00:00", "event": "login", "user": "sara", "ip": "203.0.113.64", "outcome": "failure"}
+{"ts": "2026-11-03T19:02:05+00:00", "event": "login", "user": "sara", "ip": "203.0.113.65", "outcome": "failure"}
+{"ts": "2026-11-03T19:02:30+00:00", "event": "login", "user": "sara", "ip": "203.0.113.60", "outcome": "failure"}
+{"ts": "2026-11-03T19:02:55+00:00", "event": "login", "user": "sara", "ip": "203.0.113.61", "outcome": "failure"}
+{"ts": "2026-11-03T19:03:20+00:00", "event": "login", "user": "sara", "ip": "203.0.113.62", "outcome": "failure"}
+{"ts": "2026-11-03T19:03:45+00:00", "event": "login", "user": "sara", "ip": "203.0.113.63", "outcome": "failure"}
+{"ts": "2026-11-03T19:04:10+00:00", "event": "login", "user": "sara", "ip": "203.0.113.64", "outcome": "failure"}
+{"ts": "2026-11-03T19:04:35+00:00", "event": "login", "user": "sara", "ip": "203.0.113.65", "outcome": "failure"}
+{"ts": "2026-11-03T19:05:00+00:00", "event": "login", "user": "sara", "ip": "203.0.113.60", "outcome": "failure"}
+{"ts": "2026-11-03T19:05:25+00:00", "event": "login", "user": "sara", "ip": "203.0.113.61", "outcome": "failure"}
+{"ts": "2026-11-03T19:05:50+00:00", "event": "login", "user": "sara", "ip": "203.0.113.62", "outcome": "failure"}
+{"ts": "2026-11-03T19:06:15+00:00", "event": "login", "user": "sara", "ip": "203.0.113.63", "outcome": "failure"}
+{"ts": "2026-11-03T19:06:40+00:00", "event": "login", "user": "sara", "ip": "203.0.113.64", "outcome": "failure"}
+{"ts": "2026-11-03T19:07:05+00:00", "event": "login", "user": "sara", "ip": "203.0.113.65", "outcome": "failure"}
+{"ts": "2026-11-03T19:07:30+00:00", "event": "login", "user": "sara", "ip": "203.0.113.60", "outcome": "failure"}
+{"ts": "2026-11-03T19:07:55+00:00", "event": "login", "user": "sara", "ip": "203.0.113.61", "outcome": "failure"}
+{"ts": "2026-11-03T19:08:20+00:00", "event": "login", "user": "sara", "ip": "203.0.113.62", "outcome": "failure"}
+{"ts": "2026-11-03T19:08:45+00:00", "event": "login", "user": "sara", "ip": "203.0.113.63", "outcome": "failure"}
+{"ts": "2026-11-03T19:09:10+00:00", "event": "login", "user": "sara", "ip": "203.0.113.64", "outcome": "failure"}
+{"ts": "2026-11-03T19:09:35+00:00", "event": "login", "user": "sara", "ip": "203.0.113.65", "outcome": "failure"}
+{"ts": "2026-11-03T20:00:00+00:00", "event": "login", "user": "tom", "ip": "192.0.2.13", "outcome": "success", "geo": {"city": "Bengaluru", "lat": 12.97, "lon": 77.59}}
+{"ts": "2026-11-03T21:30:00+00:00", "event": "login", "user": "tom", "ip": "203.0.113.98", "outcome": "success", "geo": {"city": "Frankfurt", "lat": 50.11, "lon": 8.68}}
+2026-11-03T21:40:00+00:00 web-1 usermod[7325]: add 'tom' to group 'sudo' by 'tom'
+{"ts": "2026-11-03T21:45:00+00:00", "event": "audit_disable", "user": "tom", "ip": "203.0.113.98", "outcome": "success", "target": "all"}
