@@ -342,7 +342,8 @@ NIRIKSHAN_TEST_DATABASE_URL=postgresql+psycopg://nirikshan:nirikshan@localhost:5
 NIRIKSHAN_TEST_REDIS_URL=redis://localhost:56379/15 pytest -q -m integration
 ```
 
-Markers: `unit`, `integration`, `e2e`, `ai_eval`, `failure`. 83 Python test items (87 with parametrisation) + a 5-spec Playwright suite
+Markers: `unit`, `integration`, `e2e`, `ai_eval`, `failure`. `pytest -m "not integration" --ignore=tests/ops` currently runs 113 passed + 1 skipped
+(82 % line coverage before the production-support module, 84 % after), plus a 5-spec Playwright suite
 covering anomaly algorithms, baselines, alert rules, the incident state machine,
 correlation/dedup, the dependency graph + blast radius, the service catalogue,
 telemetry queries, remediation registry actions + policy + RBAC + verification,
@@ -418,11 +419,38 @@ loop; no time-series partitioning yet; SSE only (no WebSocket); type coverage
 
 Model-driven tool-use loop with per-tool budgets; `pgvector` embeddings;
 multi-environment/multi-org tenancy; TimescaleDB or native partitioning for
-telemetry; richer alert-rule expressions; on-call routing / paging integration;
+telemetry; richer alert-rule expressions; paging integration for the record-only escalations;
 WebSocket transport; PII redaction in the log-search tool; replay-based eval
 against real historical incidents.
 
 ---
+
+## MES-style production support (simulated fab)
+
+On top of incident management, Nirikshan has the layer a fab production-support
+team uses. Full write-up: [`docs/production-support.md`](docs/production-support.md).
+
+- **Problem management**: incidents with the same failure signature on the same
+  tool (3 or more in 30 days) are linked to one Problem. An approved Problem
+  becomes a **known error** with a workaround, and the workaround is matched to
+  new incidents.
+- **RCA template**: 5 Whys plus a 6M fishbone (machine, method, material, man,
+  measurement, environment). A deterministic, grounded agent pre-fills it from the
+  linked incidents and cites incident refs for every cause. An Incident Commander
+  approves it under a two-person rule (the last editor cannot approve).
+- **24x7 on-call** in 12 h shifts (primary/secondary), a **severity-based
+  escalation policy** (SEV-1: primary +0, secondary +5, manager +15 min;
+  record-only, no pager is wired), and a **factory escalation bridge** with
+  owner, status, timed updates and one merged timeline.
+- **KPIs** computed from stored timestamps: MTTA, MTTR, downtime minutes by
+  line/tool, repeat-incident rate, ack-target breaches.
+
+Measured on the **simulated** dataset (`nirikshan-demo seed-factory`, seed
+20261222, 90-day window): 140 incidents, MTTA 19.0 min mean (11.2 median), MTTR
+181.9 min mean, 11,969 production-down minutes (ETCH-01 worst at 3,542), repeat
+rate 86.4 % (the generator uses only 7 failure signatures), ack-target breaches
+30.0 %, and 14 problems opened by repeat detection. These describe the simulator,
+not a real fab.
 
 ## Operations: diagnostics and runbooks
 

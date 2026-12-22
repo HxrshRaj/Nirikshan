@@ -79,3 +79,20 @@ def test_concurrent_incident_updates_are_serialised(pg_db):
         # acknowledging again is a no-op transition, not an error
         acknowledge(s2, inc2, actor="b@x")
         assert inc2.acknowledged_by == "a@x"
+
+
+def test_production_support_on_postgres(pg_db):
+    """Simulated fab seed, repeat detection, RCA drafting, escalation and KPIs on real Postgres."""
+    from datetime import UTC, datetime
+
+    from nirikshan.production import bridge, kpis
+    from nirikshan.production.seed import seed_factory
+
+    now = datetime(2026, 12, 22, 12, 0, tzinfo=UTC)
+    info = seed_factory(pg_db, now=now)
+    pg_db.commit()
+    assert info["bridges_opened"] == 2 and info["problems"] >= 5
+    k = kpis.compute(pg_db, days=90, now=now)
+    assert k["incidents"] == k["simulated_incidents"] == info["history_incidents"] + info["open_incidents"]
+    assert k["mtta"]["mean_minutes"] > 0 and k["downtime_minutes_by_line"]
+    assert all(b.updates for b in bridge.list_bridges(pg_db))

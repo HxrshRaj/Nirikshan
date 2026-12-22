@@ -53,3 +53,25 @@ export function RiskBadge({ risk }: { risk: string }) {
         : "border-ok/50 text-ok bg-ok/10";
   return <span className={`pill ${tone}`}>{risk}</span>;
 }
+
+export function RcaBadge({ status }: { status: string }) {
+  const tone =
+    status === "APPROVED"
+      ? "border-ok/50 text-ok bg-ok/10"
+      : status === "DRAFT"
+        ? "border-warn/50 text-warn bg-warn/10"
+        : status === "REJECTED"
+          ? "border-bad/50 text-bad bg-bad/10"
+          : "border-border text-muted";
+  return <span className={`pill ${tone}`}>RCA {status}</span>;
+}
+
+export function BridgeStatus({ status }: { status: string }) {
+  const tone =
+    status === "CLOSED"
+      ? "border-ok/50 text-ok bg-ok/10"
+      : status === "MONITORING"
+        ? "border-warn/50 text-warn bg-warn/10"
+        : "border-bad/50 text-bad bg-bad/10";
+  return <span className={`pill ${tone}`}>{status}</span>;
+}

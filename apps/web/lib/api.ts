@@ -81,6 +81,7 @@ export const api = {
   get: <T>(p: string) => raw<T>("GET", p),
   post: <T>(p: string, b?: unknown) => raw<T>("POST", p, b ?? {}),
   patch: <T>(p: string, b?: unknown) => raw<T>("PATCH", p, b ?? {}),
+  put: <T>(p: string, b?: unknown) => raw<T>("PUT", p, b ?? {}),
 };
 
 export async function login(email: string, password: string): Promise<Me> {
