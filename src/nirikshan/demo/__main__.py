@@ -38,6 +38,8 @@ def main() -> None:
     sp.add_argument("key", help="scenario key (db-exhaustion, deploy-regression, ...)")
     sp.add_argument("--remediate", action="store_true", help="also drive approval + remediation + verify")
     sub.add_parser("list", help="list available scenarios")
+    sf = sub.add_parser("seed-factory", help="seed SIMULATED fab production-support data (problems, on-call, bridges)")
+    sf.add_argument("--seed", type=int, default=None, help="random seed (default 20261222)")
     args = parser.parse_args()
 
     settings = get_settings()
@@ -54,6 +56,13 @@ def main() -> None:
 
     if args.cmd == "seed":
         print(json.dumps(_seed(), indent=2, default=str))
+        return
+
+    if args.cmd == "seed-factory":
+        from nirikshan.production.seed import DEFAULT_SEED, seed_factory
+
+        with session_scope() as db:
+            print(json.dumps(seed_factory(db, seed=args.seed or DEFAULT_SEED), indent=2, default=str))
         return
 
     if args.cmd == "scenario":

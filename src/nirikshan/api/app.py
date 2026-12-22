@@ -160,6 +160,7 @@ def _mount_routers(app: FastAPI) -> None:
         deployments,
         incidents,
         observability,
+        production,
         remediations,
         telemetry,
     )
@@ -174,6 +175,7 @@ def _mount_routers(app: FastAPI) -> None:
         remediations,
         agents,
         observability,
+        production,
         demo,
     ):
         app.include_router(module.router, prefix="/api")

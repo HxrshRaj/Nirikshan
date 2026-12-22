@@ -41,11 +41,10 @@ _NEXT_INCIDENT_SEQ = "incident-seq"
 
 
 def _incident_ref(db: Session) -> str:
-    n = db.scalar(select(Incident).order_by(Incident.created_at.desc()).limit(1))
-    base = 1000
-    if n and n.ref.startswith("INC-") and n.ref[4:].isdigit():
-        base = int(n.ref[4:])
-    return f"INC-{base + 1}"
+    # Highest number in use, not "newest row": rows created in one transaction
+    # share created_at, and backdated/imported incidents would otherwise collide.
+    numbers = [int(r[4:]) for r in db.scalars(select(Incident.ref).where(Incident.ref.like("INC-%"))) if r[4:].isdigit()]
+    return f"INC-{max(numbers, default=1000) + 1}"
 
 
 def add_event(
