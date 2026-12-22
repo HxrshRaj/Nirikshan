@@ -15,6 +15,7 @@ from nirikshan.core.config import get_settings
 from nirikshan.core.logging import get_logger
 from nirikshan.detection.alerts import evaluate_all_rules
 from nirikshan.detection.anomaly import scan_service
+from nirikshan.detection.correlation import is_security
 from nirikshan.domain.enums import RemediationMode
 from nirikshan.incidents.engine import ingest_alert
 from nirikshan.models import Alert, Incident, Service
@@ -57,6 +58,8 @@ def on_incident_created(db: Session, payload: dict) -> None:
     inc = db.get(Incident, payload.get("incident_id"))
     if inc is None or inc.last_investigation_run_id:
         return
+    if is_security(inc):
+        return  # the investigator knows outages; its fixes (restart, roll back) are wrong for a break-in
     from nirikshan.ai.investigator import investigate
 
     try:

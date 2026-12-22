@@ -162,6 +162,7 @@ def _mount_routers(app: FastAPI) -> None:
         observability,
         production,
         remediations,
+        security_logs,
         telemetry,
     )
 
@@ -172,6 +173,7 @@ def _mount_routers(app: FastAPI) -> None:
         deployments,
         alerting,
         incidents,
+        security_logs,
         remediations,
         agents,
         observability,

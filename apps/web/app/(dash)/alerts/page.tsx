@@ -15,6 +15,7 @@ interface Alert {
   threshold: number | null;
   fired_at: string;
   incident_id: string | null;
+  context: { technique?: { id: string; name: string; url: string } };
 }
 interface Anomaly {
   id: string;
@@ -54,7 +55,18 @@ export default function AlertsPage() {
                 </td>
                 <td className="td">{a.severity}</td>
                 <td className="td text-muted">{a.service}</td>
-                <td className="td text-muted">{a.signal_kind}</td>
+                <td className="td text-muted">
+                  {a.context.technique ? (
+                    <>
+                      <div className="text-text">{a.title}</div>
+                      <a className="text-xs text-accent" href={a.context.technique.url} target="_blank" rel="noreferrer">
+                        ATT&amp;CK {a.context.technique.id} · {a.context.technique.name}
+                      </a>
+                    </>
+                  ) : (
+                    a.signal_kind
+                  )}
+                </td>
                 <td className="td">{num(a.observed_value)}</td>
                 <td className="td text-muted">{num(a.threshold)}</td>
                 <td className="td text-muted">{ago(a.fired_at)}</td>

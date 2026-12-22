@@ -1,0 +1,152 @@
+{
+ "synthetic": true,
+ "events": [
+  {
+   "kind": "brute_force",
+   "who": "root",
+   "first": "2026-11-03T02:10:00+00:00",
+   "last": "2026-11-03T02:12:36+00:00",
+   "note": "fast SSH guessing"
+  },
+  {
+   "kind": "brute_force",
+   "who": "ravi",
+   "first": "2026-11-03T11:00:00+00:00",
+   "last": "2026-11-03T11:05:00+00:00",
+   "note": "guessing that worked"
+  },
+  {
+   "kind": "brute_force",
+   "who": "sara",
+   "first": "2026-11-03T19:00:00+00:00",
+   "last": "2026-11-03T19:09:35+00:00",
+   "note": "guessing from six addresses"
+  },
+  {
+   "kind": "credential_stuffing",
+   "who": "198.51.100.7",
+   "first": "2026-11-03T03:00:00+00:00",
+   "last": "2026-11-03T03:02:57+00:00",
+   "note": "one try per account"
+  },
+  {
+   "kind": "credential_stuffing",
+   "who": "198.51.100.8",
+   "first": "2026-11-03T04:30:00+00:00",
+   "last": "2026-11-03T04:34:00+00:00",
+   "note": "one account opened"
+  },
+  {
+   "kind": "impossible_travel",
+   "who": "li",
+   "first": "2026-11-03T15:00:00+00:00",
+   "last": "2026-11-03T15:40:00+00:00",
+   "note": "40 minutes, two continents"
+  },
+  {
+   "kind": "impossible_travel",
+   "who": "tom",
+   "first": "2026-11-03T20:00:00+00:00",
+   "last": "2026-11-03T21:30:00+00:00",
+   "note": "90 minutes"
+  },
+  {
+   "kind": "privilege_escalation",
+   "who": "www-data",
+   "first": "2026-11-03T05:00:00+00:00",
+   "last": "2026-11-03T05:00:30+00:00",
+   "note": "web server account wants root"
+  },
+  {
+   "kind": "privilege_escalation",
+   "who": "tom",
+   "first": "2026-11-03T21:40:00+00:00",
+   "last": "2026-11-03T21:40:00+00:00",
+   "note": "self-granted sudo"
+  },
+  {
+   "kind": "privilege_escalation",
+   "who": "guest7",
+   "first": "2026-11-03T16:20:00+00:00",
+   "last": "2026-11-03T16:22:00+00:00",
+   "note": "found an open admin page"
+  },
+  {
+   "kind": "suspicious_admin",
+   "who": "tom",
+   "first": "2026-11-03T21:45:00+00:00",
+   "last": "2026-11-03T21:45:00+00:00",
+   "note": "log switched off"
+  },
+  {
+   "kind": "suspicious_admin",
+   "who": "ops",
+   "first": "2026-11-03T02:30:00+00:00",
+   "last": "2026-11-03T02:30:00+00:00",
+   "note": "night export"
+  },
+  {
+   "kind": "suspicious_admin",
+   "who": "ops2",
+   "first": "2026-11-03T01:15:00+00:00",
+   "last": "2026-11-03T01:15:00+00:00",
+   "note": "night admin account"
+  },
+  {
+   "kind": "sqli_probe",
+   "who": "203.0.113.41",
+   "first": "2026-11-03T12:10:00+00:00",
+   "last": "2026-11-03T12:10:24+00:00",
+   "note": "classic SQL injection"
+  },
+  {
+   "kind": "xss_probe",
+   "who": "203.0.113.42",
+   "first": "2026-11-03T13:05:00+00:00",
+   "last": "2026-11-03T13:05:16+00:00",
+   "note": "classic XSS"
+  },
+  {
+   "kind": "trap",
+   "who": "asha",
+   "first": "2026-11-03T08:05:00+00:00",
+   "last": "2026-11-03T08:09:00+00:00",
+   "note": "forgot the password five times"
+  },
+  {
+   "kind": "trap",
+   "who": "192.0.2.200",
+   "first": "2026-11-03T09:00:00+00:00",
+   "last": "2026-11-03T09:04:00+00:00",
+   "note": "five typos behind one office address"
+  },
+  {
+   "kind": "trap",
+   "who": "192.0.2.10",
+   "first": "2026-11-03T10:10:00+00:00",
+   "last": "2026-11-03T10:12:00+00:00",
+   "note": "ordinary words that look like SQL"
+  },
+  {
+   "kind": "trap",
+   "who": "meena",
+   "first": "2026-11-03T07:30:00+00:00",
+   "last": "2026-11-03T12:30:00+00:00",
+   "note": "a real flight"
+  },
+  {
+   "kind": "trap",
+   "who": "asha",
+   "first": "2026-11-03T10:30:00+00:00",
+   "last": "2026-11-03T10:31:00+00:00",
+   "note": "one sudo typo"
+  },
+  {
+   "kind": "trap",
+   "who": "root",
+   "first": "2026-11-03T11:30:00+00:00",
+   "last": "2026-11-03T11:30:00+00:00",
+   "note": "approved change by another admin"
+  }
+ ]
+}
